@@ -1,6 +1,6 @@
 ---
 author: "YCAS"
-date: 2026-11-08
+date: 2026-11-18
 linktitle: YLC Planetarium Childrens Shows
 title: YLC Planetarium Childrens Shows
 weight: 100
