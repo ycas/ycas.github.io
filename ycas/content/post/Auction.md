@@ -1,6 +1,6 @@
 ---
 author: "YCAS"
-date: 2026-11-27
+date: 2026-12-06
 image: img/Auction.png
 linktitle: Auction
 title: Auction

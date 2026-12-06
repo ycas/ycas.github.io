@@ -1,6 +1,6 @@
 ---
 author: "YCAS"
-date: 2026-11-18
+date: 2026-12-03
 linktitle: YLC Planetarium Childrens Shows
 title: YLC Planetarium Childrens Shows
 weight: 100
@@ -10,7 +10,7 @@ prev: /post/public-starwatch/
 The York County Astronomical Society, celebrating 20 years offering planetarium programs to the public, now offering Saturday afternoon and evening programs at the York Learning Center Planetarium. 
 <br><br>** The planetarium is closing May 16, 2027. More information is <a href="https://www.astroyork.com/planetariumshows/#closing">here.</a> ** <br>
 
-### Saturday, December 5, 2026 
+### Saturday, January 30, 2027 
 * 2:00PM - **One World, One Sky: Big Bird's Adventure (pre-K to 1st grade)**<br>
 * 2:40PM - **StarWatch**<br>
 * 3:20PM - **Rusty Rocket's Last Blast (2nd to 5th grade)**
