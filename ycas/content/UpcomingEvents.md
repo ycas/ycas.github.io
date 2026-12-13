@@ -10,8 +10,6 @@ weight = 100
 
 ## 
 ![YCAS Logo](../img/YCAS2018b.jpg "York County Astronomical Society")
-<br>* **2026**<br>
-* **December 12 7pm to 9pm** StarWatch at Rudy Park<br>
 <br>* **2027**<br>
 * **January 9 7pm to 9pm** StarWatch at Rudy Park<br>
 * **January 30 2pm to 4pm** Childrens Planetarium Shows at York Learning Center<br>
